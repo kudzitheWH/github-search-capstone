@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`App matches snapshot 1`] = `
+<DocumentFragment>
+  <div
+    class="page"
+  >
+    <h1>
+      GitHub User Explorer
+    </h1>
+    <form
+      class="search-form"
+    >
+      <input
+        placeholder="Search GitHub username..."
+        type="text"
+        value=""
+      />
+      <button
+        type="submit"
+      >
+        Search
+      </button>
+    </form>
+    <ul
+      class="user-list"
+    />
+  </div>
+</DocumentFragment>
+`;

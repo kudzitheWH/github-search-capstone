@@ -1,0 +1,207 @@
+/* Overall page background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6; /* light grey */
+  color: #111827; /* dark text */
+}
+
+/* Main card-style wrapper for each screen */
+.page {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.page h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+  color: #1f2933;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 0.5rem;
+}
+
+.page h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.4rem;
+}
+
+/* Back links */
+.page > a {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.page > a:hover {
+  text-decoration: underline;
+}
+
+/* Search form */
+.search-form {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  gap: 0.5rem;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.search-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 1px #2563eb33;
+}
+
+.search-form button {
+  padding: 0.5rem 1.1rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Error + loading */
+.error-text {
+  color: #b91c1c;
+  margin-bottom: 0.75rem;
+}
+
+/* Simple list reset */
+.user-list,
+.repo-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* User items on search page */
+.user-item {
+  margin-bottom: 0.5rem;
+}
+
+.user-item a {
+  color: #111827;
+  text-decoration: none;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.user-item a:hover {
+  background-color: #e5e7eb;
+}
+
+/* User details layout */
+.user-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.avatar {
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+}
+
+/* Repo section */
+.repo-section {
+  margin-top: 1.5rem;
+}
+
+.repo-item {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.repo-item:last-child {
+  border-bottom: none;
+}
+
+.repo-item h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.repo-item p {
+  margin: 0.15rem 0;
+}
+
+/* External GitHub links (different colour as required) */
+.external-link {
+  color: #f97316; /* orange */
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.external-link:hover {
+  text-decoration: underline;
+}
+
+/* Internal navigation links for repo details */
+.repo-item a {
+  color: #2563eb;
+}
+
+.repo-item a:hover {
+  text-decoration: underline;
+}
+
+/* Small text helper */
+small {
+  color: #6b7280;
+}
+
+.repo-details-card {
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.commit-section {
+  margin-top: 1.5rem;
+}
+
+.commit-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.commit-item {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.commit-item:last-child {
+  border-bottom: none;
+}
+
+.commit-message {
+  margin: 0 0 0.2rem;
+}
+
+.commit-meta small {
+  color: #6b7280;
+}
